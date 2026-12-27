@@ -1,2 +1,6 @@
 node_modules/
+.vercel/
+.env*
+!.env.example
+.nb-sa1-data/
 *.log
